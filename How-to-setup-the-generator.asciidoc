@@ -1,7 +1,7 @@
 ***
 1. Download the files here -> https://github.com/KarmaBait/Acc-Data-Gen/releases/tag/v1.2
 2. Create a folder and move all files inside it
-3. Now access the search bar and enter 'cmd'
+3. Now access the search bar of the folder and enter 'cmd'
 4. Enter: 'python generator.py' and press Enter in order to run the program (need to have Python installed: https://www.python.org/)
 5. Have fun generating
 
